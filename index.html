@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="timer-card">
+            <h1 class="title">Pomodoro Timer</h1>
+            <div class="timer-display">
+                <span id="minutes">25</span>
+                <span class="colon">:</span>
+                <span id="seconds">00</span>
+            </div>
+            <div class="progress-ring">
+                <svg width="300" height="300">
+                    <circle class="progress-ring-bg" cx="150" cy="150" r="140"></circle>
+                    <circle class="progress-ring-circle" id="progress" cx="150" cy="150" r="140"></circle>
+                </svg>
+            </div>
+            <div class="buttons">
+                <button id="startBtn" class="btn btn-start">Start</button>
+                <button id="resetBtn" class="btn btn-reset">Reset</button>
+            </div>
+            <p class="status" id="status">Ready to focus</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
